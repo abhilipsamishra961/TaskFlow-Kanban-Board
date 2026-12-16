@@ -1,0 +1,31 @@
+
+@import "tailwindcss";
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    background-color: #0f0b19;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+  }
+}
+
+html[data-taskflow-theme="dark"] #dashboard-top {
+  background-color: #111827;
+  color: #f8fafc;
+}
+
+html[data-taskflow-theme="dark"] #dashboard-top > div > div:first-child h1,
+html[data-taskflow-theme="dark"] #dashboard-top > div > section h2,
+html[data-taskflow-theme="dark"] #dashboard-top article h3 {
+  color: #e2e8f0;
+}
+
+html[data-taskflow-theme="dark"] #dashboard-top p.text-gray-500 {
+  color: #aab8ca;
+}
